@@ -32,14 +32,14 @@
 	  ../../modules/extra/xkb.nix
 
 	  ../../modules/extra/waydroid.nix
-      ./hardware-configuration.nix
+      ./hardware-configuration-new.nix
     ];
   services.udev.packages = [ pkgs.picotool ];
 
   # Use the systemd-boot EFI boot loader.
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
-  boot.initrd.luks.devices.cryptroot.device = "/dev/disk/by-uuid/2018c403-4ad2-4e41-9546-2193fff9db4d";
+  boot.initrd.luks.devices.cryptroot.device = "/dev/disk/by-uuid/9eef8b04-0abb-4680-9d00-b40a6dba53b4";
   boot.kernelParams = [
   	"iommu=pt"
 	"no_console_suspend"
