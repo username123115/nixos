@@ -12,7 +12,6 @@
   boot.initrd.kernelModules = [ "dm-snapshot" "cryptd" ];
   boot.initrd.luks.devices."cryptroot" = {
     device = "/dev/disk/by-label/nixos-enc";
-    preLVM = true;
   };
   boot.kernelModules = [ "kvm-intel" ];
   boot.extraModulePackages = [ ];
