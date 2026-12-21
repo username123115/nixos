@@ -4,11 +4,13 @@
   inputs = { 
   # Dotfiles is a submodule
     self.submodules = true;
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    #nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+	#temporary(?) fix because some package right now is marked unsecure smh
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
 	nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     home-manager = {
-      url = "github:nix-community/home-manager/release-26.05";
+      url = "github:nix-community/home-manager";
       inputs.nixpkgs.follows  = "nixpkgs";
 
     };

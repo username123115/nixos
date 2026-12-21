@@ -1,5 +1,8 @@
 { pkgs, lib, ... } : {
 	services.mullvad-vpn.enable = true;
 	services.resolved.enable = true;
-	services.mullvad-vpn.package = pkgs.mullvad-vpn;
+
+	#services.mullvad-vpn.package = pkgs.mullvad-vpn;
+	# setting changed
+	services.mullvad-vpn.gui.enable = true;
 }
