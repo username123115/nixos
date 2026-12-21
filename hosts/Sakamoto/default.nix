@@ -17,6 +17,8 @@
 	  ../../modules/extra/openocd.nix
 	  ../../modules/extra/udiskie.nix
 
+	  ../../modules/extra/controllers.nix
+
 	  ../../modules/extra/kdeconnect.nix
 	  ../../modules/extra/podman.nix
 	  ../../modules/extra/virtualisation.nix
