@@ -86,6 +86,7 @@ find_bindir() {
 cd_find_bindir() {
   cd $(find_bindir $1)
 }
+alias nidb="nix run github:nix-community/nix-index-database"
 alias cfb="cd_find_bindir"
 alias ns="nix search nixpkgs"
 alias slop="npx @openai/codex"

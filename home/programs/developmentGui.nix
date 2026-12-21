@@ -6,7 +6,7 @@
   programs.codexDesktopLinux.enable = true;
 
   home.packages = with pkgs; [
-	obs-studio
+	(wrapOBS { plugins = [ obs-studio-plugins.droidcam-obs ]; })
 	# TODO: cve in dependency
 	# kicad
 	# kicadAddons.kikit
