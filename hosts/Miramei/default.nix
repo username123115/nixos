@@ -30,5 +30,11 @@
   time.timeZone = "America/Fort_Wayne";
   system.stateVersion = "25.11";
 
+  boot.initrd.luks.devices."cryptroot" = {
+	keyFile = "/dev/disk/by-partuuid/8ba7f823-3a6a-4388-8586-1c25f02b8457";
+	keyFileSize = 64;
+	keyFileTimeout = 60;
+  };
+
 }
 
