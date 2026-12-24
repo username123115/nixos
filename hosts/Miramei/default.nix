@@ -26,6 +26,7 @@
 
   networking.hostName = "Miramei"; # Define your hostname.
   networking.networkmanager.enable = true;  # Easiest to use and most distros use this by default.
+  networking.networkmanager.wifi.powersave = false; # fixes weird issues with jitter while trying to access server
 
   time.timeZone = "America/Fort_Wayne";
   system.stateVersion = "25.11";
