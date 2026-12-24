@@ -11,6 +11,7 @@
     ../../home/programs/commonGui.nix
     ../../home/programs/development.nix
     ../../home/programs/developmentGui.nix
+	../../home/programs/designGui.nix
     ../../home/programs/entertainment.nix
 	../../home/programs/ocr.nix
     ../../home/programs/telegram.nix
